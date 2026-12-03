@@ -338,6 +338,10 @@ LC_BUILD_VERSION     cmdsize: 32     platform: MACOS   minos: 12.0.0   sdk: 12.0
     tool:  LD   version: 711.0.0
 ```
 
+## [LC_UUID](docs/LC_UUID.md)
+
+`LC_UUID` stores the build UUID that matches a Mach-O slice to its debug symbols.
+
 ## [LC_ENCRYPTION_INFO_64](../macho_parser/docs/LC_ENCRYPTION_INFO.md)
 ```
 $ ./macho_parser --command LC_ENCRYPTION_INFO_64 sample.out
